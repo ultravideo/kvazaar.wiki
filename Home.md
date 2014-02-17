@@ -1,3 +1,3 @@
 Welcome to the Kvazaar wiki!
 
-[List of suggested topics](wiki/List-of-suggested-tasks)
+[List of suggested topics](wiki/List-of-suggested-topics)
