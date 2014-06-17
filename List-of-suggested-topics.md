@@ -4,31 +4,25 @@ The list is written mainly with students in mind, but anyone can choose to tackl
 
 Actual topics of interest include, but are not limited to:
 - Add features in C
-    - Fractional pixel Motion Estimation (FME)
     - Test Zone (TZ) motion estimation (ME) algorithm
-    - Fractional pixel Interpolation
-    - Rate Distortion Optimization (RDO)
-    - Rate Distortion Optimized Quantization (RDOQ)
+    - More Rate Distortion Optimization (RDO)
+    - Cleaner implementation for RateDistortion Optimized Quantization (RDOQ)
     - Bi-directional prediction
     - Weighted prediction
     - Rate control (RC) 
-- Parallelization (multithreaded execution)
-    - Wavefront parallel processing (WPP) 
-    - Tiles
-    - Slices
-- Optimizations with assembly code (utilizing x264asm library)
+    - Lossless coding
+    - 10bit coding
+- Optimizations with assembly code (utilizing x264asm library) or with intrinsics
+    - Transforms
     - Sum of absolute differences (SAD) function
     - Sum of absolute transformed differences (SATD) function
     - Interpolation filter
     - Intra reconstruction
 - Optimizations with OpenCL for GPU
-    - SAD function
+    - Transforms
     - SATD function
     - Interpolation filter
     - Intra mode search
     - Motion estimation
-    - Kvazaar extensions
-    - Lossless coding
-    - Internal 10bit coding
 - Testing
     - Make more unit tests for Kvazaar components
