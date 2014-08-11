@@ -13,9 +13,6 @@ Actual topics of interest include, but are not limited to:
     - Lossless coding
     - 10bit coding
 - Optimizations with assembly code (utilizing x264asm library) or with intrinsics
-    - Transforms
-    - Sum of absolute differences (SAD) function
-    - Sum of absolute transformed differences (SATD) function
     - Interpolation filter
     - Intra reconstruction
 - Optimizations with OpenCL for GPU
@@ -26,3 +23,4 @@ Actual topics of interest include, but are not limited to:
     - Motion estimation
 - Testing
     - Make more unit tests for Kvazaar components
+- Integrating Kvazaar to Libav / other library
