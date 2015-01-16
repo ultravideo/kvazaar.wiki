@@ -13,7 +13,6 @@ Actual topics of interest include, but are not limited to:
     - Lossless coding
     - 10bit coding
 - Optimizations with assembly code (utilizing x264asm library) or with intrinsics
-    - Interpolation filter
     - Intra reconstruction
 - Optimizations with OpenCL for GPU
     - Transforms
