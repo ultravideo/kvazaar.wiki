@@ -4,14 +4,10 @@ The list is written mainly with students in mind, but anyone can choose to tackl
 
 Actual topics of interest include, but are not limited to:
 - Add features in C
-    - Test Zone (TZ) motion estimation (ME) algorithm [**in progress**]
     - More Rate Distortion Optimization (RDO)
     - Cleaner implementation for RateDistortion Optimized Quantization (RDOQ)
-    - Bi-directional prediction
     - Weighted prediction
-    - Rate control (RC) [**in progress**]
     - Lossless coding
-    - 10bit coding
 - Optimizations with assembly code (utilizing x264asm library) or with intrinsics
     - Intra reconstruction
 - Optimizations with OpenCL for GPU
@@ -22,4 +18,4 @@ Actual topics of interest include, but are not limited to:
     - Motion estimation
 - Testing
     - Make more unit tests for Kvazaar components
-- Integrating Kvazaar to Libav / other library [**in progress**]
+- Integrating Kvazaar to Libav / other library (FFmpeg done)
