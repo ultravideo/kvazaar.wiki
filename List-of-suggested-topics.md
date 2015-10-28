@@ -9,7 +9,6 @@ Actual topics of interest include, but are not limited to:
     - Weighted prediction
     - Lossless coding
 - Optimizations with assembly code (utilizing x264asm library) or with intrinsics
-    - Intra reconstruction
 - Optimizations with OpenCL for GPU
     - Transforms
     - SATD function
