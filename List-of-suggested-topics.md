@@ -18,4 +18,3 @@ Actual topics of interest include, but are not limited to:
     - Motion estimation
 - Testing
     - Make more unit tests for Kvazaar components
-- Integrating Kvazaar to Libav / other library (FFmpeg done)
