@@ -1,3 +1,5 @@
-Welcome to the Kvazaar wiki!
+### Documentation:
+* [Module Hierarchy](wiki/Module-Hierarchy)
 
-[List of suggested topics](wiki/List-of-suggested-topics)
+### ToDo:
+* [List of suggested topics](wiki/List-of-suggested-topics)
