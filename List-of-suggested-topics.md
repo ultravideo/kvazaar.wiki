@@ -7,7 +7,6 @@ Actual topics of interest include, but are not limited to:
     - More Rate Distortion Optimization (RDO)
     - Cleaner implementation for RateDistortion Optimized Quantization (RDOQ)
     - Weighted prediction
-    - Lossless coding
 - Optimizations with assembly code (utilizing x264asm library) or with intrinsics
 - Optimizations with OpenCL for GPU
     - Transforms
